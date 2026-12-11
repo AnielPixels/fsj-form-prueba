@@ -39,6 +39,14 @@
   .nota{margin:8px 0 0;font-size:11.5px;color:var(--gris)}
   .btn{width:100%;min-height:54px;margin-top:20px;border:0;border-radius:10px;background:var(--teal);color:#fff;font:inherit;font-size:17px;font-weight:700;cursor:pointer}
   .ok{display:none;margin-top:16px;padding:14px;border-radius:10px;background:var(--fondo);color:var(--deep);font-size:14px}
+  dialog.terminos{width:min(720px,calc(100% - 32px));max-height:85vh;padding:0;border:0;border-radius:16px;box-shadow:0 24px 60px #0003;color:var(--texto)}
+  dialog.terminos::backdrop{background:#0a515699}
+  .t-cabeza{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 22px;background:#fff;border-bottom:1px solid #e3e7e7}
+  .t-cabeza h2{margin:0;color:var(--deep);font-size:18px;font-weight:700}
+  .t-cerrar{font:inherit;font-size:22px;line-height:1;width:36px;height:36px;border:1px solid var(--borde);border-radius:50%;background:#fff;color:var(--deep);cursor:pointer}
+  .t-cuerpo{padding:6px 22px 22px;font-size:14px;line-height:1.6}
+  .t-cuerpo h2{margin:20px 0 6px;color:var(--deep);font-size:15px}
+  .t-cuerpo p{margin:0 0 10px}.t-cuerpo ul{margin:0 0 10px;padding-left:20px}.t-cuerpo a{color:var(--teal)}
   [hidden]{display:none!important}
   @media (max-width:480px){.card{padding:22px}.fila{grid-template-columns:1fr;gap:0}}
 </style>
@@ -77,8 +85,8 @@
           <input type="checkbox">
           <span class="txt">
             <span class="nom"><span lang="es">Avisos y ofertas</span><span lang="en">Notices and offers</span><sup>*</sup></span>
-            <span class="cuerpo" lang="es">Acepto recibir de Five Star Jewelers (J &amp; V JEWELRY, INC.) avisos sobre mis compras, reparaciones, empeños, citas y cambios de horario, y también ofertas, eventos y novedades, por mensaje de texto, WhatsApp, email y llamada al número y correo que di. Hasta 4 mensajes de texto de ofertas al mes. Pueden aplicar cargos por mensajes y datos. Responde STOP para salir o HELP para ayuda. Aceptar no es condición para comprar. Ver los <a href="sms-terms/" target="_blank" rel="noopener">Términos SMS</a> y la <a href="https://fivestarjewelers.com/policies/privacy-policy" target="_blank" rel="noopener">Política de privacidad</a>.</span>
-            <span class="cuerpo" lang="en">I agree to receive from Five Star Jewelers (J &amp; V JEWELRY, INC.) notices about my purchases, repairs, pawns, appointments and schedule changes, and also offers, events and news, by text message, WhatsApp, email and phone call at the number and email I provided. Up to 4 promotional text messages per month. Message and data rates may apply. Reply STOP to opt out or HELP for help. Consent is not a condition of purchase. View the <a href="sms-terms/?lang=en" target="_blank" rel="noopener">SMS Terms</a> and <a href="https://fivestarjewelers.com/policies/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a>.</span>
+            <span class="cuerpo" lang="es">Acepto recibir de Five Star Jewelers (J &amp; V JEWELRY, INC.) avisos sobre mis compras, reparaciones, empeños, citas y cambios de horario, y también ofertas, eventos y novedades, por mensaje de texto, WhatsApp, email y llamada al número y correo que di. Hasta 4 mensajes de texto de ofertas al mes. Pueden aplicar cargos por mensajes y datos. Responde STOP para salir o HELP para ayuda. Aceptar no es condición para comprar. Ver los <a href="sms-terms/" class="abrir-terminos">Términos SMS</a> y la <a href="https://fivestarjewelers.com/policies/privacy-policy" target="_blank" rel="noopener">Política de privacidad</a>.</span>
+            <span class="cuerpo" lang="en">I agree to receive from Five Star Jewelers (J &amp; V JEWELRY, INC.) notices about my purchases, repairs, pawns, appointments and schedule changes, and also offers, events and news, by text message, WhatsApp, email and phone call at the number and email I provided. Up to 4 promotional text messages per month. Message and data rates may apply. Reply STOP to opt out or HELP for help. Consent is not a condition of purchase. View the <a href="sms-terms/?lang=en" class="abrir-terminos">SMS Terms</a> and <a href="https://fivestarjewelers.com/policies/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a>.</span>
           </span>
         </label>
 
@@ -107,6 +115,86 @@
     </form>
   </div>
 </div>
+<dialog class="terminos" id="terminos" aria-labelledby="t-titulo">
+  <div class="t-cabeza">
+    <h2 id="t-titulo"><span lang="es">Términos de mensajes de texto (SMS)</span><span lang="en">Text Message (SMS) Terms</span></h2>
+    <button type="button" class="t-cerrar" aria-label="Cerrar · Close">&times;</button>
+  </div>
+  <div class="t-cuerpo">
+    <div lang="es">
+      <h2>1. El programa</h2>
+      <p>Five Star Jewelers es una marca de J &amp; V JEWELRY, INC. ("Five Star", "nosotros"). Con tu permiso, te mandamos mensajes de texto de dos tipos:</p>
+      <ul>
+        <li><strong>Avisos de la tienda:</strong> sobre tus compras, reparaciones, empeños, citas y cambios de horario.</li>
+        <li><strong>Ofertas y novedades:</strong> ofertas, eventos y novedades de Five Star.</li>
+      </ul>
+      <p>Estos términos son solo para los mensajes de texto. No cambian otros términos de compras, empeños, reparaciones o de nuestra página web.</p>
+
+      <h2>2. Cómo te inscribes</h2>
+      <p>Te inscribes cuando nos das tu número de celular y marcas la casilla de permiso en uno de nuestros formularios. Los mensajes son automáticos y pueden ser SMS o MMS.</p>
+      <p>Dar tu permiso no es condición para comprar. Al inscribirte nos dices que el número es tuyo o que eres quien lo usa normalmente.</p>
+
+      <h2>3. Cuántos mensajes y cargos</h2>
+      <p>Te mandamos hasta 4 mensajes de ofertas al mes. Los avisos de la tienda llegan solo cuando hay algo sobre tu compra, reparación, empeño o cita. Pueden aplicar cargos por mensajes y datos según tu compañía de teléfono y tu plan.</p>
+
+      <h2>4. Cómo salir</h2>
+      <p>Responde <strong>STOP</strong> a cualquier mensaje para dejar de recibirlos. Te llega un último mensaje que confirma que saliste. También respetamos otras formas razonables de pedir que no te escribamos más, como lo pide la ley.</p>
+      <p>Para volver, llena otra vez el formulario o responde <strong>START</strong> al +1 305-526-4442.</p>
+
+      <h2>5. Ayuda</h2>
+      <p>Responde <strong>HELP</strong> a cualquier mensaje, o escribe HELP al <a href="sms:+13055264442">+1 305-526-4442</a>.</p>
+
+      <h2>6. Entrega de mensajes</h2>
+      <p>Las compañías de teléfono no son responsables por mensajes que lleguen tarde o no lleguen. La entrega depende de las redes y no está garantizada. Five Star puede cambiar, pausar o terminar este programa en cualquier momento.</p>
+
+      <h2>7. Privacidad</h2>
+      <p>Cómo usamos tus datos está en nuestra <a href="https://fivestarjewelers.com/policies/privacy-policy" target="_blank" rel="noopener">Política de privacidad</a>. No compartimos tu número de celular ni tu permiso para recibir mensajes con terceros ni empresas afiliadas para que te manden su publicidad. Solo usamos proveedores que necesitamos para mandar los mensajes.</p>
+
+      <h2>8. Cambios a estos términos</h2>
+      <p>Podemos cambiar estos términos. Los cambios se publican en esta página.</p>
+
+      <h2>9. Contacto</h2>
+      <p>Este programa es de Five Star Jewelers (J &amp; V JEWELRY, INC.). Para ayuda con los mensajes, escribe HELP al +1 305-526-4442.</p>
+    </div>
+
+    <div lang="en">
+      <h2>1. The program</h2>
+      <p>Five Star Jewelers is a brand of J &amp; V JEWELRY, INC. ("Five Star", "we", "us"). With your consent, we send you two kinds of text messages:</p>
+      <ul>
+        <li><strong>Store notices:</strong> about your purchases, repairs, pawns, appointments and schedule changes.</li>
+        <li><strong>Offers and news:</strong> offers, events and news from Five Star.</li>
+      </ul>
+      <p>These terms apply only to our text messages. They do not change any other terms for purchases, pawns, repairs or our website.</p>
+
+      <h2>2. How you sign up</h2>
+      <p>You sign up when you give us your mobile number and check the consent box on one of our forms. Messages are automated and may be SMS or MMS.</p>
+      <p>Consent is not a condition of purchase. By signing up, you confirm that you are the owner or regular user of the mobile number.</p>
+
+      <h2>3. Message frequency and charges</h2>
+      <p>We send up to 4 promotional messages per month. Store notices are sent only when there is news about your purchase, repair, pawn or appointment. Message and data rates may apply, based on your carrier and plan.</p>
+
+      <h2>4. How to opt out</h2>
+      <p>Reply <strong>STOP</strong> to any message to stop receiving them. You will get one last message confirming that you opted out. We also honor other reasonable ways of asking us to stop, as required by law.</p>
+      <p>To come back, fill out the form again or reply <strong>START</strong> to +1 305-526-4442.</p>
+
+      <h2>5. Help</h2>
+      <p>Reply <strong>HELP</strong> to any message, or text HELP to <a href="sms:+13055264442">+1 305-526-4442</a>.</p>
+
+      <h2>6. Message delivery</h2>
+      <p>Carriers are not liable for delayed or undelivered messages. Delivery depends on wireless networks and is not guaranteed. Five Star may change, pause or end this program at any time.</p>
+
+      <h2>7. Privacy</h2>
+      <p>How we use your information is described in our <a href="https://fivestarjewelers.com/policies/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a>. We do not share your mobile number or your text message consent with third parties or affiliates for their own marketing. We only use service providers we need to send the messages.</p>
+
+      <h2>8. Changes to these terms</h2>
+      <p>We may change these terms. Changes will be posted on this page.</p>
+
+      <h2>9. Contact</h2>
+      <p>This program is offered by Five Star Jewelers (J &amp; V JEWELRY, INC.). For help with messages, text HELP to +1 305-526-4442.</p>
+    </div>
+
+  </div>
+</dialog>
 <script>
   document.querySelectorAll('.tabs button').forEach(function (b) {
     b.addEventListener('click', function () {
@@ -120,6 +208,18 @@
       document.querySelectorAll('.idioma button').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
     });
   });
+  // Términos SMS en popup; si el navegador no tiene <dialog>, el link abre la página normal
+  var dlg = document.getElementById('terminos');
+  document.querySelectorAll('.abrir-terminos').forEach(function (a) {
+    a.addEventListener('click', function (ev) {
+      if (!dlg.showModal) return;
+      ev.preventDefault(); ev.stopPropagation();
+      dlg.scrollTop = 0;
+      dlg.showModal();
+    });
+  });
+  dlg.querySelector('.t-cerrar').addEventListener('click', function () { dlg.close(); });
+  dlg.addEventListener('click', function (ev) { if (ev.target === dlg) dlg.close(); });
   document.getElementById('f').addEventListener('submit', function (ev) {
     ev.preventDefault();
     document.getElementById('ok').style.display = 'block';
